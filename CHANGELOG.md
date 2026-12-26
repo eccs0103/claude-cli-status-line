@@ -1,3 +1,6 @@
+## 1.4.3 (26.12.2026)
+- Fixed a security hole on Linux and macOS: a workspace folder whose name contains `$(…)` or backticks no longer runs that text as a command when the branch is read from `git`.
+
 ## 1.4.2 (07.11.2026)
 - The package is now one bundled file (`dist/index.js`) with no runtime dependencies to install.
 - A config file that lacks some settings now fills each missing one with its default instead of failing to load.
